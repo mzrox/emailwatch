@@ -1,0 +1,3 @@
+Welcome {{name}}!
+
+Thanks for joining our list. We're glad you're here.
